@@ -75,7 +75,13 @@ export const AboutSection: React.FC = () => {
 
         {/* Contact Button */}
         <FadeIn delay={0.2} y={30}>
-          <ContactButton />
+          <a
+            href="https://t.me/shakhzod_0811"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block"
+          >
+            <ContactButton /></a>
         </FadeIn>
       </div>
     </section>
