@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, DynamicHTMLProps } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 interface FadeInProps {
   children: React.ReactNode;

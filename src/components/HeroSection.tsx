@@ -42,8 +42,8 @@ export const HeroSection: React.FC = () => {
       {/* Hero Heading */}
       <div className="w-full overflow-hidden flex justify-center z-0">
         <FadeIn delay={0.15} y={40} className="w-full">
-          <h1 className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-center text-[14vw] sm:text-[15vw] md:text-[16vw] lg:text-[17.5vw] mt-6 sm:mt-4 md:-mt-5 select-none">
-            Hi, i&apos;m Shakhzod
+          <h1 className="hero-heading font-black uppercase tracking-tight leading-none whitespace-nowrap w-full text-center text-[12vw] sm:text-[12vw] md:text-[13vw] lg:text-[14.5vw] mt-6 sm:mt-4 md:-mt-5 select-none">
+            i&apos;m Shakhzod
           </h1>
         </FadeIn>
       </div>
@@ -59,7 +59,7 @@ export const HeroSection: React.FC = () => {
             className="w-full flex justify-center"
           >
             <img
-              src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png"
+              src="hero-head.webp"
               alt="Shakhzod Portrait"
               className="w-full h-auto object-contain select-none pointer-events-none drop-shadow-2xl"
             />
@@ -74,7 +74,7 @@ export const HeroSection: React.FC = () => {
             className="text-[#D7E2EA] font-light uppercase tracking-wide leading-snug max-w-[160px] sm:max-w-[220px] md:max-w-[260px]"
             style={{ fontSize: 'clamp(0.75rem, 1.4vw, 1.5rem)' }}
           >
-            a 3d creator driven by crafting striking and unforgettable projects
+            Web developer focused on creating striking and unforgettable web projects
           </p>
         </FadeIn>
 
